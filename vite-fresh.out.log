@@ -1,0 +1,23 @@
+
+> obsidian-spiral@1.0.0 dev
+> vite --host 127.0.0.1 --port 5180 --strictPort
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m202[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5180[22m/[39m
+[2m13:46:46[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m13:47:20[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m13:48:22[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m13:49:33[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m13:49:43[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m13:49:53[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m13:50:05[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m13:50:14[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m13:50:31[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m13:52:32[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/gallery.js[22m
+[2m13:52:45[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/gallery.js[22m
+[2m13:53:06[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/script.js[22m
+[2m13:53:52[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/gallery.js[22m
+[2m13:56:09[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css?direct[22m
+[2m13:56:21[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css?direct[22m
